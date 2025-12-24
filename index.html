@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGE CONVERTOR</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="calculater">
+            <h1> JAVASCRIPT <br> <span>AGE CALCULATOR</span></h1>
+
+            <div class="input_box">
+
+                <input type="year" placeholder="Enter your age in years" id="enterInput">
+
+                <button onclick="converter()">Calculate</button>
+            </div>
+
+            <div class="result" id="res">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+    <!-------------------------------hours converter----------------------------->
+
+
+    <div class="container2">
+        <h1>HOURS <span class="">CONVERTER</span></h1>
+
+        <div class="inner">
+            <input type="text" placeholder="Enter a hours............ " id="hoursInput">
+
+            <button onclick="hoursConverter()">Calculate</button>
+        </div>
+
+        <div id="showResult">
+
+        </div>
+    </div>
+
+
+    <!-----------------------------find the next number------------------>
+
+
+    <div class="container2">
+        <h1> <span>FIND</span> <span class="color">NEXT</span> NUMBER</h1>
+
+        <div class="inner">
+            <input type="text" placeholder="Enter a number............ " id="enterNumber">
+
+            <button onclick="findNextNumber()">FIND</button>
+        </div>
+
+        <div id="showsResult">
+
+        </div>
+    </div>
+
+
+
+    <!-----------------------------upper case------------------>
+
+    <div class="container2">
+        <h1 class="fir"> <span>FIRST</span> </h1>
+        <h1> LETTER <span class="color"> CAPITALIZED</span> </h1>
+
+        <div class="inner">
+            <input type="text" placeholder="Enter a name in lowercase... " id="enterName">
+
+            <button onclick="capitalize()">CAPITALIZED</button>
+        </div>
+
+        <div id="showResults">
+
+        </div>
+    </div>
+
+
+
+    <!----------------------------------BMI------------------------>
+
+
+
+
+    <div class="container2">
+
+        <h1> BMI<span class="color"> CALCULATOR</span> </h1>
+
+        <div class="inner">
+
+            <label for="weight">Enter your weight (kg): </label>
+            <input type="number" id="weight" placeholder="e.g., 70" step="0.1"><br><br>
+
+            <label for="height">Enter your height (m): </label>
+            <input type="number" id="height" placeholder="e.g., 1.75" step="0.01"><br><br>
+
+            <button onclick="calculateBMI()">Calculate BMI</button>
+
+
+            <p id="result"></p>
+
+        </div>
+
+
+
+
+    </div>
+
+
+
+    <!------------------- random Array--------------->
+
+
+
+
+
+
+
+
+    <div class="container2">
+        <h1> <span> RANDOM </span> <span class="color"> ARRAY</span> </h1>
+
+
+        <div class="inner">
+
+            <input type="number" id="arraySize" placeholder="Enter array size">
+            <br><br>
+
+            <button onclick="generateArray()">Generate Array</button>
+
+
+            <p id="arrayOutput"></p>
+            <p id="resultOutput"></p>
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+    <!-------------- three boxes----------->
+
+
+
+
+    <div class="container2">
+
+        <h1> THREE <span class="color"> BOXES</span> </h1>
+
+
+        <div class="inner">
+
+
+           
+
+           
+            
+            <div id="showResults">
+
+
+             <label for="firstinput">Enter First Number:</label>   
+        <input type="text" placeholder="Enter First Number" id="firstinput">
+        <br>
+
+
+           <label for="secondinput">Enter Second Number:</label>
+        <input type="text" placeholder="Enter Second Number" id="secondinput">
+
+         <label for="result">Result:</label>
+        <input type="text" placeholder="Result" id="inputresult">
+
+
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

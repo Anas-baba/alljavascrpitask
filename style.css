@@ -1,0 +1,172 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    width: 100%;
+    min-height: 100vh;
+    color: #fff;
+    padding: 10px;
+    background:  linear-gradient(135deg,#4203a9,#90bafc);
+}
+
+.container{
+    
+    text-align: center;
+}
+.calculater{
+    width: 100%;
+    max-width:600px;
+    margin-left: 10%;
+    margin-top: 10%;
+}
+
+.calculater h1{
+    font-size: 60px;
+}
+
+.calculater h1 span{
+    color: #ffff77;
+}
+
+.input_box{
+    margin: 40px 0;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.3);
+}
+
+.input_box input{
+    border: 0;
+    outline: 0;
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 14px 20px;
+    position: relative;
+}
+.input_box button{
+     border: 0;
+    outline: 0;
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 14px 20px;
+    position: relative;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+/*-------------hours converter-----------*/
+
+.container2{
+    width: 45%;
+    margin-left:10% ;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+.container2 h1{
+    font-size: 50px;
+}
+
+.container2 h1 span{
+    color: #ffff77;
+}
+
+.container2 input{
+    border: 0;
+    outline: 0;
+    padding: 14px 25px;
+    border-radius: 4px;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.container2 button{
+    border: 0;
+    outline: 0;
+    padding: 14px 25px;
+    border-radius: 4px;
+     font-size: 18px;    
+
+}
+
+.inner{
+
+    margin-top: 30px;
+    
+      background: rgba(255,255,255,0.3);
+      padding: 25px 35px;
+      border-radius: 20px;
+}
+
+#showResult{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+
+
+
+/*---------------------------------- FIND NEXT NUMBER-----------------*/
+
+.color{
+    color: #270360 !important;
+}
+
+
+
+/*------------------------------------------------------------------*/
+
+.fir{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+/*---------------------*/
+
+#showsResult{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
+}
+
+#showResults{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+#result{
+    text-align: center;
+    margin-top: 10px;
+    color: #270360;
+
+
+}
+
+#resultOutput{
+     text-align: center;
+    margin-top: 10px;
+    color: #270360;
+}
+
+#arrayOutput{
+     text-align: center;
+    margin-top: 10px;
+    color: #270360;
+}
+
+
+#firstinput{
+    margin-bottom: 10px !important;
+}
+#secondinput{
+ margin-bottom: 10px ;   
+}
